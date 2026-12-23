@@ -40,6 +40,14 @@ A tall part is never sharp from bottom to top in one picture. A focus stack merg
 
 ![A focus stack from the sample project](https://raw.githubusercontent.com/Jellono/MicroView/main/docs/manual/img/sample_32_focus_stack.jpg)
 
+## Height map
+
+After a focus stack, click **Show height map**. The map shows which areas of the part are high (red) and which are low (blue).
+
+![A height map: the left side is low, the right side is high](https://raw.githubusercontent.com/Jellono/MicroView/main/docs/manual/img/height_map.jpg)
+
+The map shows the order of the heights, not a size in millimetres. Turn the focus from the bottom of the part to the top, or the colours are the wrong way round.
+
 ## Stitching
 
 The microscope sees only a few millimetres. Stitching joins many views into one large picture of the part.

@@ -19,10 +19,10 @@
 | [Look at a Part](Look-at-a-Part) | Focus, zoom, freeze, rotate |
 | [Improve the Picture](Improve-the-Picture) | Sliders, white balance, view styles, focus peaking |
 | [Calibrate](Calibrate) | Calibrate with a ruler or a printed grid |
-| [Measure and Mark](Measure-and-Mark) | Distance, rectangle, circle, angle, area, arrows, notes, guides |
-| [Save Pictures and Videos](Save-Pictures-and-Videos) | Snapshots, video, time-lapse, focus stacking, stitching |
-| [Inspect Parts](Inspect-Parts) | PASS / FAIL log and reports |
-| [Compare with a Good Part](Compare-with-a-Good-Part) | Split, blend, difference |
+| [Measure and Mark](Measure-and-Mark) | Distance, rectangle, circle, angle, area, edge snap, tolerance, object count, lens correction |
+| [Save Pictures and Videos](Save-Pictures-and-Videos) | Snapshots, video, time-lapse, focus stacking, height map, stitching |
+| [Inspect Parts](Inspect-Parts) | PASS / FAIL log, reports, code reader |
+| [Compare with a Good Part](Compare-with-a-Good-Part) | Split, blend, difference, highlight, difference alarm |
 | [Projects](Projects) | One file for the settings, pictures and videos of a job |
 | [File Locations](File-Locations) | Where your files are, and how to change the places |
 | [Themes](Themes) | The colour themes |

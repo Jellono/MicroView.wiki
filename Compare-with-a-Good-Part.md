@@ -18,6 +18,16 @@ The slider moves the split line, or sets the strength of the blend or the differ
 
 *In the sample project, a mirrored view takes the place of the second part.*
 
+## Highlight and the difference alarm
+
+Select **Highlight** to mark the areas that differ from the reference in red. The slider sets the sensitivity.
+
+![A missing part, marked in red](https://raw.githubusercontent.com/Jellono/MicroView/main/docs/manual/img/compare_highlight.jpg)
+
+Below the slider, the app shows how much of the picture differs from the reference, in percent. Type a limit in **Alarm above**. Above the limit, the value turns red and shows **ALARM**. Each result that you log gets the value in its notes.
+
+Line the part up with the reference first. A part that is shifted differs everywhere.
+
 ---
 
 [← Inspect Parts](Inspect-Parts) | [Home](Home) | [Projects →](Projects)

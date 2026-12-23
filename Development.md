@@ -29,6 +29,7 @@ The tests need no microscope and open no window. GitHub runs them on Windows, Li
 | `microview/help.py` | Tooltips, the guided tour and the Help menu |
 | `microview/project.py` | Project files (SQLite) |
 | `microview/calibration.py` | Calibration grid PDFs |
+| `microview/analysis.py` | Image analysis: edge snap, object count, lens correction, code reader, difference, PDF report |
 | `microview/stitch.py` | Live stitching: joins the frames of a moving part into one picture |
 | `microview/themes.py` | The colour themes. A new theme is one more entry in `THEMES` |
 | `microview/paths.py` | Where the app keeps its files; opening and printing on each system |

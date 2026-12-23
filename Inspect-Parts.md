@@ -10,6 +10,10 @@ Each result saves a snapshot and adds a line to `inspection_log.csv`. The file o
 
 Click **Create and open report** to make a page with each logged part, its picture and its result. You can print the page from the browser.
 
+Click **Report as PDF** to get the same report as a PDF file, with six parts on a page.
+
+**Read the part name from a code.** Put the QR code or barcode of the part below the lens, in focus. Click **Read code from picture**. The text of the code goes into the Part box.
+
 <br clear="right">
 
 | | |
