@@ -4,7 +4,7 @@
 
 ## Start here
 
-1. Read the [Requirements](Requirements) for Windows, Linux and macOS.
+1. On Windows, download the installer from the [releases page](https://github.com/Jellono/MicroView/releases/latest). On other systems, read the [Requirements](Requirements).
 2. Follow [Install and Start](Install-and-Start).
 3. [Calibrate](Calibrate), so sizes show in real units.
 4. [Measure and Mark](Measure-and-Mark) your part.
@@ -20,7 +20,7 @@
 | [Improve the Picture](Improve-the-Picture) | Sliders, white balance, view styles, focus peaking |
 | [Calibrate](Calibrate) | Calibrate with a ruler or a printed grid |
 | [Measure and Mark](Measure-and-Mark) | Distance, rectangle, circle, angle, area, arrows, notes, guides |
-| [Save Pictures and Videos](Save-Pictures-and-Videos) | Snapshots, video, time-lapse, focus stacking |
+| [Save Pictures and Videos](Save-Pictures-and-Videos) | Snapshots, video, time-lapse, focus stacking, stitching |
 | [Inspect Parts](Inspect-Parts) | PASS / FAIL log and reports |
 | [Compare with a Good Part](Compare-with-a-Good-Part) | Split, blend, difference |
 | [Projects](Projects) | One file for the settings, pictures and videos of a job |

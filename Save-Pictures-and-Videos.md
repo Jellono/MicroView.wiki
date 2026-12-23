@@ -40,6 +40,32 @@ A tall part is never sharp from bottom to top in one picture. A focus stack merg
 
 ![A focus stack from the sample project](https://raw.githubusercontent.com/Jellono/MicroView/main/docs/manual/img/sample_32_focus_stack.jpg)
 
+## Stitching
+
+The microscope sees only a few millimetres. Stitching joins many views into one large picture of the part.
+
+1. Put one end of the part below the lens and focus.
+2. Click **Start stitching**.
+3. Slide the part slowly. Do not turn it, and do not lift it.
+4. Look at the map in the top right corner of the picture. It shows the area you have so far, and a frame for the current view.
+5. Cover the full area that you want. You can go left, right, up and down in any order.
+6. Click **Finish stitching**.
+7. Press <kbd>S</kbd> to save the large picture.
+
+![Stitching in progress, with the map in the corner](https://raw.githubusercontent.com/Jellono/MicroView/main/docs/manual/img/stitching.jpg)
+
+The large picture keeps the calibration of the live picture. So you can measure a distance that is longer than one view.
+
+![A measurement across a stitched picture](https://raw.githubusercontent.com/Jellono/MicroView/main/docs/manual/img/stitched_result.jpg)
+
+The two pictures above show a drawn test board, not a real part.
+
+- If the frame on the map turns red, the app has lost the position. Slide the part back until the frame is in the accent colour again.
+- Move slowly: about one quarter of the view each second is a good speed.
+- A surface without detail, such as clean glass or plain paper, cannot be stitched.
+- Areas that the microscope did not see stay black.
+- The largest stitched picture is 64 megapixels. At that size the app finishes by itself.
+
 ---
 
 [← Measure and Mark](Measure-and-Mark) | [Home](Home) | [Inspect Parts →](Inspect-Parts)

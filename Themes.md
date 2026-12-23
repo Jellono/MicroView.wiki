@@ -19,7 +19,7 @@ The app changes at once. The theme is saved for your user account on this comput
 | **Sand** | Warm paper tones, amber accents |
 | **High contrast** | Black and white with yellow, for bright workshop screens |
 
-> **Note:** You cannot change the theme during a recording, a time-lapse or a focus stack.
+> **Note:** You cannot change the theme during a recording, a time-lapse, a focus stack or stitching.
 
 ---
 

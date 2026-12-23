@@ -29,10 +29,16 @@ The tests need no microscope and open no window. GitHub runs them on Windows, Li
 | `microview/help.py` | Tooltips, the guided tour and the Help menu |
 | `microview/project.py` | Project files (SQLite) |
 | `microview/calibration.py` | Calibration grid PDFs |
+| `microview/stitch.py` | Live stitching: joins the frames of a moving part into one picture |
 | `microview/themes.py` | The colour themes. A new theme is one more entry in `THEMES` |
 | `microview/paths.py` | Where the app keeps its files; opening and printing on each system |
+| `packaging/` | The Windows installer: `microview.spec` (PyInstaller) and `installer.iss` (Inno Setup) |
 | `docs/` | The user manual, the guide that F1 opens, and their pictures |
 | `tests/` | Automated tests |
+
+## The Windows installer
+
+GitHub builds `MicroView-Setup-<version>.exe` when the maintainer pushes a version tag, for example `v1.4.0`. The workflow packs the app with PyInstaller, makes the setup program with Inno Setup, installs it, runs `MicroView.exe --self-test`, and publishes it on the [releases page](https://github.com/Jellono/MicroView/releases).
 
 ## The project file format
 

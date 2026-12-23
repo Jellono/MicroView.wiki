@@ -1,3 +1,5 @@
+> **Windows:** the [installer](Install-and-Start) includes Python and all packages. The lists below are for a start from the source.
+
 ## All systems
 
 | Item | Requirement |

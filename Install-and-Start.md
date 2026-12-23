@@ -15,7 +15,18 @@ The picture shows the microscope on a printed calibration grid.
 
 <br clear="right">
 
-**Steps**
+**Windows: use the installer**
+
+You do not need Python for this.
+
+1. Open the [releases page](https://github.com/Jellono/MicroView/releases/latest).
+2. Download `MicroView-Setup-<version>.exe`.
+3. Run the file. Windows can show the warning "Windows protected your PC", because the installer is not signed. Click **More info**, then **Run anyway**.
+4. Connect the microscope with its USB cable.
+5. Select **PC Camera** on the screen of the microscope.
+6. Start **Micro View** from the Start menu.
+
+**All systems: run from the source**
 
 1. Download or clone this repository.
 2. Open a terminal in the `MicroView` folder.
